@@ -16,7 +16,7 @@ Trabajaremos con el dataset que contiene datos sobre la cancelación de un mes e
 Datos del usuario del mes anterior
 
 - <b>Registro de visitas y compras</b> 
-([dataset](https://github.com/AleCuahuizo/pronosticos_y_predicciones)) 
+([dataset](https://github.com/AleCuahuizo/pronosticos_y_predicciones/blob/main/gym_churn_us.csv)) 
 
 
 ### **Análisis**
