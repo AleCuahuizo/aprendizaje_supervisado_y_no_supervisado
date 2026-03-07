@@ -16,7 +16,7 @@ Trabajaremos con el dataset que contiene datos sobre la cancelación de un mes e
 Datos del usuario del mes anterior
 
 - <b>Registro de visitas y compras</b> 
-([dataset](https://github.com/AleCuahuizo/data_wrangling/blob/main/gym_churn_us.csv)) 
+([dataset](https://github.com/AleCuahuizo/pronosticos_y_predicciones)) 
 
 
 ### **Análisis**
@@ -27,15 +27,23 @@ Una vez analizados los datos, tenemos los siguientes resultados más relevantes:
 
 - Se construyen dos modelos para predecir la cancelación de usuarios y se obtiene lo siguiente:
     - **Regresión Logística:**
+
     Métricas de clasificación de Regresión Logística
+
 	Exactitud: 0.92
+
 	Precisión: 0.85
+
 	Recall: 0.83
 
     - **Bosque aleatorio:**
+
     Métricas de clasificación de Random Forest
+
 	Exactitud: 0.92
+
 	Precisión: 0.84
+
 	Recall: 0.82
 
 Las métricas no varían mucho en cada modelo. En este caso, no podemos guiarnos con la exactitud, pues nuestras clases no están equilibradas. 
